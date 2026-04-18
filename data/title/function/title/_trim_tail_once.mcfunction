@@ -6,4 +6,4 @@ data modify storage nether_ninjas:io temp_nul set value "__not_empty__"
 execute if data storage nether_ninjas:io text_final[0] if data storage nether_ninjas:io text_final[-1].text run data modify storage nether_ninjas:io temp_nul set from storage nether_ninjas:io text_final[-1].text
 execute if data storage nether_ninjas:io {temp_nul:""} run data remove storage nether_ninjas:io text_final[-1]
 
-scoreboard players remove #TitleRemain titile.timer_temp 1
+scoreboard players remove #TitleRemain title.timer_temp 1
