@@ -1,4 +1,5 @@
 $data modify storage nether_ninjas:io text_component set value $(text_component)
+data modify storage nether_ninjas:io step set value 1
 
 function title:title/interpret
 

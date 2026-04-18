@@ -37,6 +37,20 @@ Parameters:
 - `pitch`: Sound pitch.
 - `tag`: Extra tag added to the spawned `text_display`.
 
+Character reveal step defaults to `1` character per animation step.
+
+### `title:new_step`
+Creates one animated `text_display` and lets you control how many characters are removed per step.
+
+```mcfunction
+/function title:new_step {text_component:<component>,step:<int>,pause_tick:<int>,clear_tick:<int>,sound:"<sound_id>",pitch:<float>,tag:"<tag>"}
+```
+
+`step` behavior:
+- `step <= 0` is clamped to `1`.
+- `step` greater than remaining tail text length will safely remove that component.
+- Recursion always stops when `text_final` becomes empty.
+
 ### `title:main`
 Tick function that updates all entities tagged `dialog_title`.
 
