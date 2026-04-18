@@ -72,3 +72,7 @@ Example with `extra` parts (note that nested extras are ignored):
 2. A `text_display` is summoned with metadata in `entity.data`.
 3. `title:main` advances the animation according to `pause_tick`.
 4. After the last step, the entity is tagged finished and removed after `clear_tick`.
+
+## Demonstration
+
+[Watch the demonstration](https://youtu.be/AY_hkEBN-20)
